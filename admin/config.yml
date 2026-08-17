@@ -1,0 +1,44 @@
+backend:
+  name: git-gateway
+  branch: main # Agar github ki branch master hai toh yahan master likhna baad mein
+
+media_folder: "img"
+public_folder: "img"
+
+collections:
+  - name: "products_data"
+    label: "Website Products"
+    files:
+      - file: "data/products.json"
+        name: "products"
+        label: "Manage Products List"
+        fields:
+          - name: "products_list"
+            label: "Products List"
+            widget: "list"
+            fields:
+              - {label: "Product Name", name: "name", widget: "string"}
+              - {label: "Category", name: "category", widget: "select", options: ["Smart Watch", "Earbuds", "Gadgets", "Gaming"]}
+              - {label: "Sold Count (e.g. 500+)", name: "sold", widget: "string"}
+              - {label: "Stock Available", name: "stock", widget: "number"}
+              - {label: "Product Image", name: "img", widget: "image"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Price Unit Label (e.g. per piece)", name: "sub", widget: "string", default: "per piece"}
+              - label: "Prices & Plans"
+                name: "prices"
+                widget: "object"
+                fields:
+                  - {label: "Plan 1 Name (e.g. Single Unit)", name: "plan1_name", widget: "string"}
+                  - {label: "Plan 1 Price (PKR)", name: "plan1_price", widget: "number"}
+                  - {label: "Plan 2 Name (e.g. Combo Offer)", name: "plan2_name", widget: "string", required: false}
+                  - {label: "Plan 2 Price (PKR)", name: "plan2_price", widget: "number", required: false}
+              - label: "Specifications"
+                name: "specifications"
+                widget: "list"
+                fields:
+                  - {label: "Spec Name (e.g. Battery)", name: "key", widget: "string"}
+                  - {label: "Spec Details (e.g. 5000mAh)", name: "value", widget: "string"}
+              - label: "Key Features (Add Emojis!)"
+                name: "features"
+                widget: "list"
+                field: {label: "Feature", name: "feature_text", widget: "string"}

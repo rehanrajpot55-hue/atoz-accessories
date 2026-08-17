@@ -1,0 +1,27 @@
+{
+  "products_list": [
+    {
+      "name": "Smart Ultra Watch Series 8",
+      "category": "Smart Watch",
+      "sold": "640+",
+      "stock": 3,
+      "img": "img/product1.jpg",
+      "description": "Experience the ultimate smartwatch companion equipped with advanced fitness tracking and Bluetooth calling.",
+      "sub": "per piece",
+      "prices": {
+        "plan1_name": "Single Unit",
+        "plan1_price": 3499,
+        "plan2_name": "Bundle Offer (2x)",
+        "plan2_price": 6499
+      },
+      "specifications": [
+        { "key": "Display", "value": "2.02 inch HD Retina" },
+        { "key": "Connectivity", "value": "Bluetooth 5.2" }
+      ],
+      "features": [
+        "⌚ Bluetooth Calling",
+        "❤️ Heart Rate Tracker"
+      ]
+    }
+  ]
+}
