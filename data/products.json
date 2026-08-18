@@ -1,27 +1,47 @@
 {
   "products_list": [
     {
-      "name": "Smart Ultra Watch Series 8",
-      "category": "Smart Watch",
-      "sold": "640+",
-      "stock": 3,
-      "img": "img/product1.jpg",
-      "description": "Experience the ultimate smartwatch companion equipped with advanced fitness tracking and Bluetooth calling.",
       "sub": "per piece",
+      "img": "img/product1.jpg",
       "prices": {
         "plan1_name": "Single Unit",
         "plan1_price": 3499,
         "plan2_name": "Bundle Offer (2x)",
         "plan2_price": 6499
       },
+      "name": "Smart Ultra Watch Series 8",
       "specifications": [
-        { "key": "Display", "value": "2.02 inch HD Retina" },
-        { "key": "Connectivity", "value": "Bluetooth 5.2" }
+        {
+          "key": "Display",
+          "value": "2.02 inch HD Retina"
+        },
+        {
+          "key": "Connectivity",
+          "value": "Bluetooth 5.2"
+        }
       ],
+      "sold": "640+",
+      "stock": 3,
+      "description": "Experience the ultimate smartwatch companion equipped with advanced fitness tracking and Bluetooth calling.",
       "features": [
         "⌚ Bluetooth Calling",
         "❤️ Heart Rate Tracker"
-      ]
+      ],
+      "category": "Smart Watch"
+    },
+    {
+      "sub": "per piece",
+      "name": "hasnain",
+      "category": "Earbuds",
+      "sold": "500",
+      "stock": -11,
+      "img": "img/whatsapp-image-2026-08-17-at-21.52.47-3-.jpeg",
+      "description": "sss",
+      "prices": {
+        "plan1_name": "sss",
+        "plan1_price": -2,
+        "plan2_price": -19
+      }
     }
   ]
 }
